@@ -4,9 +4,10 @@ field_1_name:
   description: "Name of the first user field to hide (leave blank to disable)"
 
 field_1_allowed_groups:
-  type: group_list
+  type: list
   default: ""
-  description: "Groups that can see field 1"
+  list_type: compact
+  description: "Comma-separated group names that can see field 1"
 
 field_2_name:
   type: string
@@ -14,9 +15,10 @@ field_2_name:
   description: "Name of the second user field to hide (leave blank to disable)"
 
 field_2_allowed_groups:
-  type: group_list
+  type: list
   default: ""
-  description: "Groups that can see field 2"
+  list_type: compact
+  description: "Comma-separated group names that can see field 2"
 
 field_3_name:
   type: string
@@ -24,9 +26,10 @@ field_3_name:
   description: "Name of the third user field to hide (leave blank to disable)"
 
 field_3_allowed_groups:
-  type: group_list
+  type: list
   default: ""
-  description: "Groups that can see field 3"
+  list_type: compact
+  description: "Comma-separated group names that can see field 3"
 
 field_4_name:
   type: string
@@ -34,9 +37,10 @@ field_4_name:
   description: "Name of the fourth user field to hide (leave blank to disable)"
 
 field_4_allowed_groups:
-  type: group_list
+  type: list
   default: ""
-  description: "Groups that can see field 4"
+  list_type: compact
+  description: "Comma-separated group names that can see field 4"
 
 field_5_name:
   type: string
@@ -44,6 +48,7 @@ field_5_name:
   description: "Name of the fifth user field to hide (leave blank to disable)"
 
 field_5_allowed_groups:
-  type: group_list
+  type: list
   default: ""
-  description: "Groups that can see field 5"
+  list_type: compact
+  description: "Comma-separated group names that can see field 5"

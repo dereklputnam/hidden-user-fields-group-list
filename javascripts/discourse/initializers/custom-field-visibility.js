@@ -65,9 +65,9 @@ export default {
         }
 
         // Check if user is in any of the allowed groups for this rule
-        // group_list settings are pipe-separated strings
+        // list type settings come as comma-separated strings
         const allowedGroupsStr = rule.allowed_groups || "";
-        const allowedGroups = allowedGroupsStr.split('|').map(g => g.trim()).filter(g => g.length > 0);
+        const allowedGroups = allowedGroupsStr.split(',').map(g => g.trim()).filter(g => g.length > 0);
         const isInAllowedGroup = allowedGroups.some(group => userGroupNames.includes(group));
 
         if (isInAllowedGroup) {
