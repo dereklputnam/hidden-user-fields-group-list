@@ -6,8 +6,8 @@ field_1_name:
 field_1_allowed_groups:
   type: list
   default: ""
-  list_type: compact
-  description: "Comma-separated group names that can see field 1"
+  list_type: group
+  description: "Groups that can see field 1"
 
 field_2_name:
   type: string
@@ -17,8 +17,8 @@ field_2_name:
 field_2_allowed_groups:
   type: list
   default: ""
-  list_type: compact
-  description: "Comma-separated group names that can see field 2"
+  list_type: group
+  description: "Groups that can see field 2"
 
 field_3_name:
   type: string
@@ -28,8 +28,8 @@ field_3_name:
 field_3_allowed_groups:
   type: list
   default: ""
-  list_type: compact
-  description: "Comma-separated group names that can see field 3"
+  list_type: group
+  description: "Groups that can see field 3"
 
 field_4_name:
   type: string
@@ -39,8 +39,8 @@ field_4_name:
 field_4_allowed_groups:
   type: list
   default: ""
-  list_type: compact
-  description: "Comma-separated group names that can see field 4"
+  list_type: group
+  description: "Groups that can see field 4"
 
 field_5_name:
   type: string
@@ -50,5 +50,5 @@ field_5_name:
 field_5_allowed_groups:
   type: list
   default: ""
-  list_type: compact
-  description: "Comma-separated group names that can see field 5"
+  list_type: group
+  description: "Groups that can see field 5"
